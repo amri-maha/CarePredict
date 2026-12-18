@@ -1,0 +1,399 @@
+{
+  "colonnes": [
+    "race",
+    "gender",
+    "age",
+    "admission_type_id",
+    "discharge_disposition_id",
+    "admission_source_id",
+    "time_in_hospital",
+    "medical_specialty",
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient",
+    "diag_1",
+    "diag_2",
+    "diag_3",
+    "number_diagnoses",
+    "max_glu_serum",
+    "A1Cresult",
+    "metformin",
+    "repaglinide",
+    "nateglinide",
+    "chlorpropamide",
+    "glimepiride",
+    "acetohexamide",
+    "glipizide",
+    "glyburide",
+    "tolbutamide",
+    "pioglitazone",
+    "rosiglitazone",
+    "acarbose",
+    "miglitol",
+    "troglitazone",
+    "tolazamide",
+    "insulin",
+    "glyburide-metformin",
+    "glipizide-metformin",
+    "glimepiride-pioglitazone",
+    "metformin-rosiglitazone",
+    "metformin-pioglitazone",
+    "change",
+    "diabetesMed"
+  ],
+  "numeriques": [
+    "age",
+    "time_in_hospital",
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient",
+    "number_diagnoses"
+  ],
+  "categorielles": [
+    "race",
+    "gender",
+    "admission_type_id",
+    "discharge_disposition_id",
+    "admission_source_id",
+    "medical_specialty",
+    "diag_1",
+    "diag_2",
+    "diag_3",
+    "max_glu_serum",
+    "A1Cresult",
+    "metformin",
+    "repaglinide",
+    "nateglinide",
+    "chlorpropamide",
+    "glimepiride",
+    "acetohexamide",
+    "glipizide",
+    "glyburide",
+    "tolbutamide",
+    "pioglitazone",
+    "rosiglitazone",
+    "acarbose",
+    "miglitol",
+    "troglitazone",
+    "tolazamide",
+    "insulin",
+    "glyburide-metformin",
+    "glipizide-metformin",
+    "glimepiride-pioglitazone",
+    "metformin-rosiglitazone",
+    "metformin-pioglitazone",
+    "change",
+    "diabetesMed"
+  ],
+  "defauts": {
+    "age": 65.0,
+    "time_in_hospital": 3.0,
+    "num_lab_procedures": 44.0,
+    "num_procedures": 1.0,
+    "num_medications": 14.0,
+    "number_outpatient": 0.0,
+    "number_emergency": 0.0,
+    "number_inpatient": 0.0,
+    "number_diagnoses": 8.0,
+    "race": "Caucasian",
+    "gender": "Female",
+    "admission_type_id": "1",
+    "discharge_disposition_id": "1",
+    "admission_source_id": "7",
+    "medical_specialty": "Inconnu",
+    "diag_1": "Circulatoire",
+    "diag_2": "Circulatoire",
+    "diag_3": "Circulatoire",
+    "max_glu_serum": "Non_realise",
+    "A1Cresult": "Non_realise",
+    "metformin": "No",
+    "repaglinide": "No",
+    "nateglinide": "No",
+    "chlorpropamide": "No",
+    "glimepiride": "No",
+    "acetohexamide": "No",
+    "glipizide": "No",
+    "glyburide": "No",
+    "tolbutamide": "No",
+    "pioglitazone": "No",
+    "rosiglitazone": "No",
+    "acarbose": "No",
+    "miglitol": "No",
+    "troglitazone": "No",
+    "tolazamide": "No",
+    "insulin": "No",
+    "glyburide-metformin": "No",
+    "glipizide-metformin": "No",
+    "glimepiride-pioglitazone": "No",
+    "metformin-rosiglitazone": "No",
+    "metformin-pioglitazone": "No",
+    "change": "No",
+    "diabetesMed": "Yes"
+  },
+  "options": {
+    "race": [
+      "AfricanAmerican",
+      "Asian",
+      "Caucasian",
+      "Hispanic",
+      "Inconnu",
+      "Other"
+    ],
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "admission_type_id": [
+      "1",
+      "2",
+      "3",
+      "Autre",
+      "Inconnu"
+    ],
+    "discharge_disposition_id": [
+      "1",
+      "2",
+      "22",
+      "23",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "Autre",
+      "Inconnu"
+    ],
+    "admission_source_id": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "Autre",
+      "Inconnu"
+    ],
+    "medical_specialty": [
+      "Autre",
+      "Cardiology",
+      "Emergency/Trauma",
+      "Family/GeneralPractice",
+      "Inconnu",
+      "InternalMedicine",
+      "Nephrology",
+      "Orthopedics",
+      "Orthopedics-Reconstructive",
+      "Radiologist",
+      "Surgery-General"
+    ],
+    "diag_1": [
+      "Autre",
+      "Circulatoire",
+      "Diabete",
+      "Digestif",
+      "Genito-urinaire",
+      "Inconnu",
+      "Musculo-squelettique",
+      "Respiratoire",
+      "Traumatisme",
+      "Tumeurs"
+    ],
+    "diag_2": [
+      "Autre",
+      "Circulatoire",
+      "Diabete",
+      "Digestif",
+      "Genito-urinaire",
+      "Inconnu",
+      "Musculo-squelettique",
+      "Respiratoire",
+      "Traumatisme",
+      "Tumeurs"
+    ],
+    "diag_3": [
+      "Autre",
+      "Circulatoire",
+      "Diabete",
+      "Digestif",
+      "Genito-urinaire",
+      "Inconnu",
+      "Musculo-squelettique",
+      "Respiratoire",
+      "Traumatisme",
+      "Tumeurs"
+    ],
+    "max_glu_serum": [
+      ">200",
+      ">300",
+      "Non_realise",
+      "Norm"
+    ],
+    "A1Cresult": [
+      ">7",
+      ">8",
+      "Non_realise",
+      "Norm"
+    ],
+    "metformin": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "repaglinide": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "nateglinide": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "chlorpropamide": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "glimepiride": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "acetohexamide": [
+      "No",
+      "Steady"
+    ],
+    "glipizide": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "glyburide": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "tolbutamide": [
+      "No",
+      "Steady"
+    ],
+    "pioglitazone": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "rosiglitazone": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "acarbose": [
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "miglitol": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "troglitazone": [
+      "No",
+      "Steady"
+    ],
+    "tolazamide": [
+      "No",
+      "Steady"
+    ],
+    "insulin": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "glyburide-metformin": [
+      "Down",
+      "No",
+      "Steady",
+      "Up"
+    ],
+    "glipizide-metformin": [
+      "No",
+      "Steady"
+    ],
+    "glimepiride-pioglitazone": [
+      "No"
+    ],
+    "metformin-rosiglitazone": [
+      "No",
+      "Steady"
+    ],
+    "metformin-pioglitazone": [
+      "No",
+      "Steady"
+    ],
+    "change": [
+      "Ch",
+      "No"
+    ],
+    "diabetesMed": [
+      "No",
+      "Yes"
+    ]
+  },
+  "bornes": {
+    "age": [
+      5.0,
+      95.0
+    ],
+    "time_in_hospital": [
+      1.0,
+      14.0
+    ],
+    "num_lab_procedures": [
+      1.0,
+      132.0
+    ],
+    "num_procedures": [
+      0.0,
+      6.0
+    ],
+    "num_medications": [
+      1.0,
+      81.0
+    ],
+    "number_outpatient": [
+      0.0,
+      42.0
+    ],
+    "number_emergency": [
+      0.0,
+      42.0
+    ],
+    "number_inpatient": [
+      0.0,
+      12.0
+    ],
+    "number_diagnoses": [
+      1.0,
+      16.0
+    ]
+  }
+}

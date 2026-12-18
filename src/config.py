@@ -28,9 +28,11 @@ INPUT_COLUMNS = [
 ]
 
 # --- Sortie de predict_risk(patient: dict) ---
-# {"probability": float entre 0 et 1, "level": "faible" | "moyen" | "eleve"}
+# Le score n'est pas une probabilité calibrée.
 RISK_LEVELS = ["faible", "moyen", "eleve"]
 
-# Seuils provisoires : à recalibrer une fois le modèle choisi,
-# car les probabilités dépendent de la gestion du déséquilibre.
-RISK_THRESHOLDS = {"moyen": 0.10, "eleve": 0.20}
+# --- Seuils choisis sur les prédictions hors échantillon ---
+RISK_THRESHOLDS = {
+    "moyen": 0.45,
+    "eleve": 0.60
+}
