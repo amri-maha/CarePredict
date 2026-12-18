@@ -1,21 +1,123 @@
 # CarePredict
-exploiter les données hospitalières à l'aide de techniques de Machine Learning afin d'analyser les profils des patients, prédire le risque de réadmission et identifier les patients nécessitant un suivi prioritaire
 
+**Exploiter les données hospitalières à l'aide de techniques de Machine Learning afin d'analyser les profils des patients, prédire le risque de réadmission et identifier les patients nécessitant un suivi prioritaire.**
 
-# Modèle CarePredict : mode d'emploi
+## 1. Présentation du projet
 
-- **Modèle** : LightGBM réglé. ROC-AUC test 0,66, PR-AUC test 0,181 (taux de base 9 %).
-- **Utilisation** : **from src.predict import predict_risk** puis **predict_risk({"number_inpatient": 2, ...})**.
-- **Champs absents** : remplacés par une valeur par défaut **(model/schema.json)**.
-- **Niveaux** : faible (< 0,45), moyen (0,45 à 0,60), élevé (≥ 0,60).
-  Taux de réadmission observés sur le test : 5,4 % / 9,8 % / 19,7 %.
+CarePredict est un projet de Machine Learning basé sur les données hospitalières des patients diabétiques. Il vise à anticiper les réadmissions dans les 30 jours suivant une sortie d'hospitalisation.
 
-## Pièges pour l'interface
-- Le score n'est pas une probabilité : afficher le niveau de risque, pas « x % de chances ».
-- **ag**e est numérique (milieu de la tranche : 5, 15, ..., 95), pas une tranche en texte.
-- **admission_type_id**, **admission_source_id**, **discharge_disposition_id** sont des catégories (texte).
-  Les choix possibles sont dans **schema.json** > **options**.
-- Ce n'est pas un outil de diagnostic : c'est une aide à la priorisation du suivi.
+L'objectif est de fournir un outil d'aide à la décision permettant d'identifier les patients présentant un risque élevé et de faciliter la priorisation du suivi médical.
 
-## Limites
-Données de 1999-2008 (hôpitaux américains), signal modeste, précision basse (environ 20 % au niveau élevé).
+## 2. Jeu de données
+
+Le projet utilise le jeu de données **Diabetes 130-US Hospitals for Years 1999-2008**, issu de UCI Machine Learning Repository.
+
+- 101 766 séjours hospitaliers environ.
+- 50 variables initiales.
+- Données collectées auprès de 130 hôpitaux américains.
+
+Source : https://archive.ics.uci.edu/dataset/296/diabetes-130-us-hospitals-for-years-1999-2008
+
+## 3. Objectifs
+
+- Explorer et analyser les données hospitalières.
+- Nettoyer et préparer les données.
+- Analyser les profils des patients.
+- Entraîner et comparer des modèles de Machine Learning.
+- Prédire le risque de réadmission à 30 jours.
+- Identifier les patients nécessitant un suivi prioritaire.
+- Interpréter les résultats du modèle.
+
+## 4. Technologies utilisées
+
+- Python
+- Pandas et NumPy
+- Scikit-learn
+- LightGBM et XGBoost
+- Imbalanced-learn
+- Joblib
+- Pytest
+- Matplotlib et Seaborn
+- SHAP
+
+## 5. Structure du projet
+
+```text
+CarePredict/
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── README.md
+├── notebooks/
+│   ├── 01_exploration.ipynb
+│   ├── 02_preprocessing.ipynb
+│   └── 03_modeling.ipynb
+├── src/
+│   ├── config.py
+│   ├── preprocessing.py
+│   └── predict.py
+├── model/
+│   ├── train.py
+│   ├── model.joblib
+│   ├── metrics.json
+│   └── schema.json
+├── tests/
+│   └── test_predict.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+## 6. Installation
+
+Créer et activer l'environnement virtuel :
+
+```bash
+python -m venv .venv
+source .venv/Scripts/activate
+```
+
+Installer les dépendances :
+
+```bash
+pip install -r requirements.txt
+```
+
+## 7. Modèle et prédiction
+
+Le modèle final est un pipeline Scikit-learn intégrant un prétraitement des variables numériques et catégorielles, suivi d'un classifieur LightGBM.
+
+Les fichiers du modèle sont disponibles dans le dossier `model/` :
+
+- `model.joblib` : modèle entraîné.
+- `metrics.json` : métriques et seuils de risque.
+- `schema.json` : structure des variables et valeurs par défaut.
+
+La fonction `predict_risk()` du fichier `src/predict.py` permet d'obtenir un score et un niveau de risque pour un patient.
+
+Les niveaux retournés sont :
+
+- `faible`
+- `moyen`
+- `eleve`
+
+## 8. Tests
+
+Exécuter les tests automatisés :
+
+```bash
+python -m pytest -v
+```
+
+Dernier résultat obtenu : **11 tests réussis**.
+
+## 9. Organisation du projet
+
+Le travail est réparti en deux parties :
+
+- **Data Science / Machine Learning :** exploration, prétraitement, entraînement, évaluation, prédiction et tests.
+- **Application et analyse :** analyse des profils patients, interprétation des résultats et développement de l'interface utilisateur.
+
+## 10. Avertissement
+
+CarePredict est un projet académique. Les prédictions sont expérimentales et ne remplacent pas le jugement d'un professionnel de santé.
