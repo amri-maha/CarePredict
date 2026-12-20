@@ -1,0 +1,12 @@
+cat > .gitignore << 'EOF'
+# Données brutes (à télécharger depuis UCI)
+data/raw/*
+!data/raw/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.env
+EOF
