@@ -1,6 +1,4 @@
 cat > .gitignore << 'EOF'
-# Données brutes (à télécharger depuis UCI)
-data/raw/*
 !data/raw/.gitkeep
 
 # Python
