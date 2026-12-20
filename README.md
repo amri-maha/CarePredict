@@ -82,6 +82,9 @@ CarePredict/
 ├── .gitignore
 └── README.md
 
+
+
+
 ## 6. Installation
 
 Créer et activer l'environnement virtuel :
@@ -90,13 +93,11 @@ Créer et activer l'environnement virtuel :
 python -m venv .venv
 source .venv/Scripts/activate
 ```
-
 Installer les dépendances :
 
 ```bash
 pip install -r requirements.txt
 ```
-
 ## 7. Modèle et prédiction
 
 Le modèle final est un pipeline Scikit-learn intégrant un prétraitement des variables numériques et catégorielles, suivi d'un classifieur LightGBM.
