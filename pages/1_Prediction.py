@@ -1,6 +1,6 @@
 """Page Prédiction : formulaire patient -> score de risque (CarePredict).
 
-À placer dans pages/1_Prediction.py. Lancer depuis la racine : streamlit run app.py
+Lancer depuis la racine : streamlit run app.py
 """
 import sys
 from pathlib import Path
@@ -124,3 +124,6 @@ if submitted:
     else:
         fig = explain_patient(patient)  # TODO : adapter à la fonction réelle
         st.pyplot(fig)
+    with st.expander("Importance globale des variables"):
+        from src.explain import global_importance_figure
+        st.pyplot(global_importance_figure())
