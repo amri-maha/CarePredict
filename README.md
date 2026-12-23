@@ -44,29 +44,46 @@ Source : https://archive.ics.uci.edu/dataset/296/diabetes-130-us-hospitals-for-y
 
 ```text
 CarePredict/
+├── app.py                          
+├── pages/
+│   ├── 1_Prediction.py             
+│   ├── 2_Patients_prioritaires.py  
+│   └── 3_Profils.py                
 ├── data/
 │   ├── raw/
+│   │   ├── diabetic_data.csv
+│   │   └── IDS_mapping.csv
 │   ├── processed/
+│   │   ├── clean_data.csv
+│   │   ├── patients_scored.csv
+│   │   ├── clusters.csv
+│   │   └── profils_clusters.csv
 │   └── README.md
 ├── notebooks/
 │   ├── 01_exploration.ipynb
+│   ├── 01b_profils_clustering.ipynb
 │   ├── 02_preprocessing.ipynb
 │   └── 03_modeling.ipynb
 ├── src/
 │   ├── config.py
 │   ├── preprocessing.py
-│   └── predict.py
+│   ├── predict.py
+│   └── explain.py
 ├── model/
 │   ├── train.py
 │   ├── model.joblib
 │   ├── metrics.json
 │   └── schema.json
+├── reports/
+│   └── figures/
 ├── tests/
 │   └── test_predict.py
 ├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
+
+
 
 ## 6. Installation
 
@@ -76,13 +93,11 @@ Créer et activer l'environnement virtuel :
 python -m venv .venv
 source .venv/Scripts/activate
 ```
-
 Installer les dépendances :
 
 ```bash
 pip install -r requirements.txt
 ```
-
 ## 7. Modèle et prédiction
 
 Le modèle final est un pipeline Scikit-learn intégrant un prétraitement des variables numériques et catégorielles, suivi d'un classifieur LightGBM.
