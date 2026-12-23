@@ -1,0 +1,10 @@
+cat > .gitignore << 'EOF'
+!data/raw/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.env
+EOF
